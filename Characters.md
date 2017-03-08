@@ -17,3 +17,9 @@
 //Introduction to character<br>
 //description of character<br>
 //ingame trivia<br>
+
+## Dirlik ![Imgur](http://i.imgur.com/ViRiJSK.png)
+
+//Introduction to character<br>
+//description of character<br>
+//ingame trivia<br>
