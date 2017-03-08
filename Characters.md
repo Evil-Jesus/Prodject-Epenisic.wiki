@@ -23,3 +23,4 @@
 //Introduction to character<br>
 //description of character<br>
 //ingame trivia<br>
+Followers?? ![Imgur](http://i.imgur.com/ib7c8hR.png) ![Imgur](http://i.imgur.com/8L56rro.png)
