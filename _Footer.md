@@ -1,1 +1,1 @@
-Footer
+(Discord Link) - (Homepage link) - (steam link)
