@@ -1,6 +1,6 @@
 //Write abaut what characters are and their function in the game
 
-##Skulldude ![img]http://i.imgur.com/NmEkBHe.png[/img]
+##Skulldude ![Imgur](http://i.imgur.com/NmEkBHe.png)
 
 //Introduction to character
 //description of character
