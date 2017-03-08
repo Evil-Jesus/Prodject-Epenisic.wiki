@@ -11,3 +11,9 @@
 //Introduction to character
 //description of character
 //ingame trivia
+
+## BlueMoose ![Imgur](http://i.imgur.com/TPjZijM.png)
+
+//Introduction to character
+//description of character
+//ingame trivia
