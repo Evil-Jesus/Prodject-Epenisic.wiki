@@ -8,7 +8,7 @@
 
 ## Sir Pike ![Imgur](http://i.imgur.com/MzaetI7.png)
 
-//Introduction to character
+//Introduction to character <br>
 //description of character
 //ingame trivia
 
