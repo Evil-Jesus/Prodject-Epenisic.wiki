@@ -2,6 +2,8 @@
 
 ##Skulldude ![Imgur](http://i.imgur.com/NmEkBHe.png)
 
++ Mystery dude
+
 //Introduction to character<br>
 //description of character<br>
 //ingame trivia<br>
