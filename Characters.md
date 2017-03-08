@@ -6,7 +6,7 @@
 //description of character
 //ingame trivia
 
-## Sir Pike [img]http://i.imgur.com/MzaetI7.png[/img]
+## Sir Pike [Imgur](http://i.imgur.com/MzaetI7.png)
 
 //Introduction to character
 //description of character
