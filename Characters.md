@@ -1,6 +1,6 @@
 //Write abaut what characters are and their function in the game
 
-##Skulldude ![Imgur](http://i.imgur.com/NmEkBHe.png)
+##[Skulldude](https://github.com/Evil-Jesus/Prodject-Epenisic/wiki/Skulldude) ![Imgur](http://i.imgur.com/NmEkBHe.png)
 
 + Mystery dude
 
