@@ -1,0 +1,3 @@
+#Elijah - Elf
+
+#Loruc - Dwarf
