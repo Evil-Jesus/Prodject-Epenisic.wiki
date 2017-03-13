@@ -1,0 +1,15 @@
+##Large kingdoms
++ 
++ 
++ 
+
+##Towns
++
++
++
+
+##Settlements
+
++
++
++
